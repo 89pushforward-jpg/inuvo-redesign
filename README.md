@@ -22,7 +22,7 @@ Modern, conversion-focused redesign of [inuvo.co.uk](https://www.inuvo.co.uk/) �
 
 - [ ] **Hero video**: replace the placeholder in `index.html` (search for `HERO VIDEO`) with `assets/hero.mp4` + poster
 - [ ] **Price**: `£49.99` / `£79.99` are placeholders — original site does not display a price; confirm with client (appears in hero, offer card, comparison table, buy bar)
-- [ ] Product photos for features/unboxing sections (optional upgrade)
+- [x] Product photos — original photos from inuvo.co.uk placed across the page (hero, features, before/after results, unboxing kit, offer splash, final couple)
 - [ ] Hook up real checkout (buttons currently link to the existing product page)
 
 ## Design
